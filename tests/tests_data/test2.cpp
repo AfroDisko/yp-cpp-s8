@@ -4,19 +4,19 @@ class Base {
 public:
     virtual void func() {}
     virtual void func(int a) = 0;
-    virtual ~Base() {}
+    ~Base() {}
 };
 
 class Derived : public Base {
 public:
-    void func() {}  // Переопределен без override
+    void func() {}       // Переопределен без override
     void func(int a) {}  // Переопределен без override
-    ~Derived() {}  // Деструктор без override
+    ~Derived() {}        // Деструктор без override
 };
 
 class SubDerived : public Derived {
 public:
-    void func() {}  // Переопределен без override
+    void func() {}       // Переопределен без override
     void func(int a) {}  // Переопределен без override
 };
 
